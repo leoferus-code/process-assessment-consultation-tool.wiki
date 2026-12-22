@@ -49,6 +49,8 @@
 
 15. **Phase 1, Wave D: the review pack.** Eight decisions, each with a recommendation, a 10-minute tour and a new estimate.
 
+16. **The full VMPI example is inside PACT.** Four made-up stores, the survey, results, team reports, an action plan and a guided tour. It is ready to show, and it can be copied for another service department.
+
 ## Next step
 **Phase 2: the foundation.** Real sign-in, real data, and scores that match the original VMPI tool exactly.
 - It starts when Ricardo says go.
@@ -59,7 +61,6 @@
 - The hand-over log for agents is `docs/v3/phase-1/PROGRESS.md`.
 
 ## What needs Ricardo
-- Say yes to merging Phase 1 into main.
 - Say go for Phase 2, and give access to the private repository.
 - Later: choose someone for the first-time owner test.
 - Before hosting a copy for a client: a written hosting agreement that covers their data.
