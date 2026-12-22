@@ -1,10 +1,11 @@
 # Project status
 
-**Last updated:** December 22, 2026.
+**Last updated:** December 21, 2026 (the entries dated December 22 were written before this one).
 
 ## Where we are
 - **Planning for version 3 is finished.** The plan covers the full platform, in five phases.
-- **No building has started.** The tool itself does not exist yet. Only plans, examples and checks exist.
+- **Phase 1 is finished.** **Ricardo approved Phase 1 on December 21, 2026.** One part, a test with a first-time person, is on hold until before Phase 3.
+- **The real tool does not exist yet.** Phase 1 makes a clickable prototype and written specifications only.
 - **Every decision is made.** None are open (see [Decisions](Decisions)).
 - **The look is approved.** Ricardo reviewed a mockup of the prototype on December 22.
 
@@ -13,18 +14,52 @@
 2. **Version 3 plan.** Brings together every earlier plan, the Training discovery and the v3 brief.
 3. **Saved examples.** Five examples are saved as starting points (see [Saved examples](Saved-examples)).
 4. **Modularity check.** A check that proves the templates don't force the tool to know about one subject. It reports **0 problems** today.
-5. **Everything is on main,** the copy GitHub shows first.
+5. **Everything up to Phase 1 is on main,** the copy GitHub shows first. Phase 1 work stays on its own branch until Ricardo approves it.
 6. **How PACT is shared is decided:** one master, many independent copies, hosted wherever each client wants (D25).
 7. **PACT is free for everyone** under the Apache 2.0 license. Client information is kept in a separate private repository (D26, D27), and that is now a standing rule with an automatic check (D28).
 
+8. **Phase 1, Wave A.**
+   - The prototype's page frame, in the approved look, with four sample projects to switch between.
+   - Two shared rules: what to talk about first, and keeping small groups hidden.
+   - A self-test page. All 267 checks pass.
+   - Outlines of the written specifications.
+9. **"Start from scratch."** Five short questions make a new, empty project on any subject.
+   - Three of the questions can hold the client's exact words.
+   - Questions can be uploaded from Word, Excel, CSV or text, or pasted.
+   - The last question has checkboxes, so you can pick several answers or all of them.
+   - A project can be saved as a file and loaded again. The prototype itself keeps nothing.
+
+10. **Phase 1, Wave B: working screens in every step.**
+   - **Build:** start from a survey you have, edit a project three ways, and approve an add-on.
+   - **Collect:** phone forms, with each side hidden from the other until release.
+   - **Discover:** who to talk to first, two views side by side, coaching, history, totals, a dashboard, and themes from comments.
+   - **Act:** one plan from four sources, and an honest look at whether it helped.
+   - The five review tests from the VMPI review can be tried in order.
+
+11. **Plain words on every page.** Each page says what it is for and explains its own words. This came from Ricardo's first review.
+
+12. **Phase 1, Wave C: setup and AI.**
+   - **Setup:** a pretend walk-through for each place a copy can run, with updates, moving and restoring.
+   - **AI:** three choices, and the exact list of what would be sent. Hidden and unreleased answers never go.
+   - **The first-time owner test** is ready to run. The page gives the tasks and keeps the time.
+
+13. **A next step on every page.** Each page says what to do there, and has one button to the next page.
+
+14. **The full instructor demo is inside PACT.** An overview, forms for each person, color tiles, a coaching plan and a guided tour, with made-up people.
+
+15. **Phase 1, Wave D: the review pack.** Eight decisions, each with a recommendation, a 10-minute tour and a new estimate.
+
 ## Next step
-**Phase 1: architecture and a clickable prototype.**
-- A clickable tour of the three parts: Build, Collect and Discover.
-- Written specifications.
+**Phase 2: the foundation.** Real sign-in, real data, and scores that match the original VMPI tool exactly.
+- It starts when Ricardo says go.
+- It needs access to the private repository.
+- The first-time owner test must be done before Phase 3.
 - Still no real building, sign-in or deployment.
-- Ends with Ricardo's review.
-- **A brief for Phase 1 is ready,** so any agent can take over the work: `docs/v3/PHASE-1-BRIEF.md`. It lists every task, what "done" means, which checks to run, and how to hand over to the next agent.
+- Phase 1 ends with Ricardo's review.
+- The hand-over log for agents is `docs/v3/phase-1/PROGRESS.md`.
 
 ## What needs Ricardo
-- Nothing is blocked. The next step starts when Ricardo says go.
+- Say yes to merging Phase 1 into main.
+- Say go for Phase 2, and give access to the private repository.
+- Later: choose someone for the first-time owner test.
 - Before hosting a copy for a client: a written hosting agreement that covers their data.

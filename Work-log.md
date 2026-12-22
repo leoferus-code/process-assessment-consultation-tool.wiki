@@ -2,6 +2,85 @@
 
 Newest first. One entry for each work session that changed something.
 
+## December 21, 2026: Phase 1 approved
+- Ricardo said yes to all eight decisions in the Phase 1 review. They are now in the decision list.
+- The first-time owner test moves to before Phase 3.
+
+## December 21, 2026: clearer multiple choice
+- In Start from scratch, the last question ("What should happen with the answers?") now shows a checkbox on every choice, so it is clear you can pick several or all of them.
+
+## December 21, 2026: upload questions
+- Ricardo asked for a way to bring in questions he already has. It reads Word, Excel, CSV and text files, or a pasted list.
+- You check the list before anything is added. The file stays on your device.
+- "A mix" now lets you choose how each question is answered.
+- All 267 checks pass.
+
+## December 21, 2026: Phase 1, Wave D
+- Wrote the Phase 1 review: what was built, what was not tested, and eight decisions with recommendations.
+- Put the review inside the prototype, with a button for each decision.
+- Compared the technology choices, using current facts. Free Cloudflare databases now stop with errors after a daily limit, so the review recommends the paid plan for real clients.
+- Made a new estimate for the later phases.
+- Following the review's own tour found two small problems in the guided tour. Both are fixed.
+- All 257 checks pass. Phase 1 now waits for Ricardo's review.
+
+## December 21, 2026: the full instructor demo
+- Ricardo's instructor demo now replaces the old instructor sample, with all of its functions. A checklist shows where each one is.
+- The people, places and stories are made up. The original wording stays private.
+- Changes to this sample are kept in your browser. One button puts it back to how it started.
+- Added a hidden panel that shows or hides any sample.
+- Trying the real page found a mistake that broke typing in forms. It was fixed, and the build now checks for it.
+- All 256 checks pass. The first-time owner test is on hold.
+
+## December 21, 2026: always a next step
+- Ricardo asked how anyone would know what to do next on a page that only shows information.
+- Every page now says what to do there, and has one "Next" button that leads through the whole project.
+- All 234 checks pass.
+
+## December 21, 2026: new picture on Home
+- Ricardo asked for the Home picture to be a cascade. It starts with your project, then steps down through Build, Collect, Discover and Act.
+
+## December 21, 2026: Phase 1, Wave C
+- Built the Setup pages: where a copy runs, updates, and moving or restoring a copy.
+- Built the AI page. It shows exactly what an AI would get, and hidden or unreleased answers are never on that list.
+- Nothing is real yet. No page asks for a password, a key or a payment.
+- Wrote the test steps for backups, moving a copy, and updates that go wrong.
+- Prepared the first-time owner test. It still needs a person.
+- All 231 checks pass. Not tested yet: a real phone, a screen reader, and a real first-time person.
+
+## December 21, 2026: clearer for everyone
+- Ricardo tried Wave B and found three cards confusing. They were rewritten in plain words.
+- Added "New project" to the project menu.
+- Every page now says what it is for, and explains its own words.
+- New rule from Ricardo: people with no technical background will use PACT, so every choice must say what it does before you pick it.
+- Ricardo confirmed that saving a project as a file works.
+
+## December 21, 2026: Phase 1, Wave B
+- Built working screens for Build, Collect, Discover and Act, all on made-up data.
+- You can fill in both sides of a form yourself, then see them compared.
+- The list of people and each person's own page always lead with the same item, even after the order is changed.
+- Small groups stay hidden in charts, totals, exports and AI requests.
+- All 207 checks pass. Another 11 lines are listed as not tested yet, each with the reason.
+- Clicking through found a dead end between the two forms. It was fixed.
+- Found for later: if everyone in a group gives the same answer, the group's result gives away each person's answer.
+- Not tested yet: a real phone, a screen reader, printing on paper, and other browsers.
+
+## December 21, 2026: "Start from scratch"
+- Ricardo asked for a way to begin with an empty project, not only from a sample. He approved it from a mock-up.
+- Added five short questions and a review page. The review shows what is empty, what was left out, and what to decide before publishing.
+- Ricardo added a "Verbatim by the client" choice. The client's words are kept exactly as typed.
+- A project can be saved as a file and loaded again. Files with real client words belong in the private repository.
+- All 140 checks pass. Not tested yet: a real phone, a screen reader, and the browser's own save step.
+
+## December 21, 2026: Phase 1, Wave A
+- Built the prototype's page frame in the approved look. It works on phone and desktop sizes.
+- It loads all four sample projects with the same code. No topic words are in that code.
+- Built the one shared rule for what to talk about first, and the shared rule that keeps small groups hidden.
+- Built a self-test page. It reads the expected answers from the Training example's own documents. All 128 checks pass.
+- Broke the rules on purpose in eight ways, to prove the self-test notices. It caught all eight.
+- Wrote the outlines of the specifications.
+- Not tested yet: a real phone, a screen reader, and printing on paper.
+- Nothing was merged into main. The work is on its own Phase 1 branch.
+
 ## December 22, 2026: mockup, and bring your own AI
 - Made a mockup of the prototype: a "How it works" page and eight screens. Ricardo approved the look.
 - Wrote the look into the Phase 1 brief, so any agent can match it.
