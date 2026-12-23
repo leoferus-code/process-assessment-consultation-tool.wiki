@@ -2,6 +2,70 @@
 
 Newest first. One entry for each work session that changed something.
 
+## December 23, 2026: Phase 2 is on main
+- Ricardo said yes to putting Phase 2 on main, the copy GitHub shows first.
+- Nothing new went online.
+
+## December 22, 2026: Phase 2 is approved
+- Ricardo approved Phase 2, the foundation.
+- One test failed when the computer was busy. It is fixed, and still catches the problem it was written for.
+- Before Phase 3 starts, someone new needs to try PACT in the first-time owner test.
+
+## December 22, 2026: temporary client sites are in the plan
+- Ricardo decided that PACT can be hosted for a client for a limited time, and then removed.
+- Each client gets a separate site. The test site stays for testing only.
+- The plan now has the steps, a removal checklist, and what must be built first.
+- Only the plan changed. No client site exists.
+
+## December 22, 2026: the private test site is online
+- PACT now runs on the real Cloudflare, under its own name, with made-up data only.
+- Sign-in, comparisons, small-group privacy, backup and erase all work there. All 8 online tests pass.
+- Testing it led to a bug: the first visitors of a brand-new site could see an error page. It is fixed.
+- Ricardo wants to keep the test site.
+- The live VMPI tool was not touched.
+
+## December 22, 2026: add-ons, backups and separate copies
+- Ricardo decided that small teams stay protected.
+- Parts of a project can be switched off and on. Nothing is lost, and old reports still open.
+- A template can be shared without private information in it.
+- A project can be backed up, restored, moved or erased.
+- Results from the original VMPI tool can be brought in. The official scores match.
+- One command makes a separate copy of PACT. Two copies can't see each other.
+- Nothing is online.
+
+## December 21, 2026: four more checks for the first-time test
+- The test now also checks that survey takers need no sign-in, that it works on a real phone, that it can be read aloud, and that every color has a symbol and a word.
+- Spanish comes no earlier than the pilot.
+
+## December 21, 2026: sign-in and privacy
+- People can now sign in, by invitation only. Owners need two steps.
+- The server checks who is asking before every action.
+- Small groups, comments and totals are protected, also against adding and subtracting, and against looking before and after a change.
+- A separate reviewer attacked it twice and found 19 holes. All are fixed, and each now has its own test.
+- Nothing is online.
+- One question is open: the new privacy rule hides about half of the answers for teams of two or three people.
+
+## December 21, 2026: any subject, and the database
+- Ricardo asked for certainty that PACT works for any subject, not only the ones with a template.
+- Two new tests prove it on every change. One replaces every project word with nonsense and expects the same results. The other makes up 1,500 random projects and runs them.
+- This found limits, now removed. For example, a scored project can now have comment questions, and answers can be numbers and dates.
+- PACT can now save projects, forms, answers, findings and actions. The same tests pass in both places it must run.
+- Every result keeps the version of the questions it came from.
+- Nothing is online. Sign-in comes next.
+
+## December 21, 2026: the template checker
+- Ricardo chose the sign-in library, Better Auth. It gets added in a later step.
+- PACT now checks every setting in a template. If something is wrong, it says where, in plain words, and suggests the right spelling.
+- Added the five small template additions Ricardo approved, such as a list of what each role may see.
+- Scores are unchanged.
+
+## December 21, 2026: Phase 2 begins
+- Wrote the Phase 2 plan: 16 steps in build order, each with what "done" means.
+- Moved the calculations into the real engine. The prototype uses the same copy, and still passes all 285 checks.
+- The engine gives the same scores as the original VMPI tool in every comparison we ran, including its results codes.
+- Compared sign-in libraries, and recommended one. Ricardo has not decided yet.
+- Nothing was put online, and the live VMPI tool was not touched.
+
 ## December 21, 2026: the full VMPI example
 - Ricardo asked for the complete VMPI build inside the demo, so he can show it to clients. Private details were removed first.
 - It now has four made-up stores, a page that shows where teams differ, a report for each team, an action plan with owners, and a guided tour.
