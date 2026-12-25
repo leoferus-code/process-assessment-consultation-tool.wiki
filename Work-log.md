@@ -2,6 +2,24 @@
 
 Newest first. One entry for each work session that changed something.
 
+## December 25, 2026: Phase 3 is built
+- PACT has real screens now: build a project, collect answers on a phone, and see the results.
+- Nobody needs an account to answer. A private link locks to one phone.
+- Several raters of one person can be seen one at a time or as an average, and compared with each other.
+- The wholesale parts example has its 30 questions. An agent interviewed another agent, who played the owner.
+- A test robot uses every page, on phone and computer size, each time something changes.
+- Separate agents attacked the work in four reviews. What they found is fixed, and has its own tests.
+- The last review was repeated until it found nothing serious. Most of its later findings were about totals, which could sometimes show what one person got.
+- Nothing new went online. The live VMPI tool was not touched, and its scores still match.
+
+## December 25, 2026: the Phase 3 plan is written
+- The plan for the real screens has seven steps, a time estimate and what "done" means for each step.
+- Ricardo asked for as little involvement as possible, so the plan now builds itself after one yes.
+- Ricardo answered the four open choices. Forms need no account, and a forwarded link opens nothing.
+- He added a page that compares observers with each other.
+- The test with a real person moves to the pilot. Agents who know nothing about PACT do it first.
+- Only plans changed. Nothing was built, and nothing new went online.
+
 ## December 23, 2026: Phase 2 is on main
 - Ricardo said yes to putting Phase 2 on main, the copy GitHub shows first.
 - Nothing new went online.

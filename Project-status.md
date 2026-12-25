@@ -1,12 +1,13 @@
 # Project status
 
-**Last updated:** December 23, 2026.
+**Last updated:** December 25, 2026.
 
 ## Where we are
 - **Planning for version 3 is finished.** The plan covers the full platform, in five phases.
-- **Phase 1 is finished.** **Ricardo approved Phase 1 on December 21, 2026.** One part, a test with a first-time person, is on hold until before Phase 3.
-- **Phase 2 is finished.** **Ricardo approved it on December 22, 2026.** Scores match the original VMPI tool. A private test site is online, with made-up data only. It has no screens yet. Those come in Phase 3.
-- **Every decision is made.** None block the work now (see [Decisions](Decisions)).
+- **Phase 1 is finished.** **Ricardo approved Phase 1 on December 21, 2026.** One part, a test with a first-time person, moved to the pilot in Phase 5.
+- **Phase 2 is finished.** **Ricardo approved it on December 22, 2026.** Scores match the original VMPI tool. A private test site is online, with made-up data only. It still runs the Phase 2 version, without screens.
+- **Phase 3 is built.** You can set up a project, collect answers on a phone, and see the results. It is for made-up answers only until an outside security review.
+- **Every decision is made** (see [Decisions](Decisions)).
 - **The look is approved.** Ricardo reviewed a mockup of the prototype on December 22.
 
 ## Done so far
@@ -14,7 +15,7 @@
 2. **Version 3 plan.** Brings together every earlier plan, the Training discovery and the v3 brief.
 3. **Saved examples.** Five examples are saved as starting points (see [Saved examples](Saved-examples)).
 4. **Modularity check.** A check that proves the templates don't force the tool to know about one subject. It reports **0 problems** today.
-5. **Everything through Phase 2 is on main,** the copy GitHub shows first.
+5. **Everything through Phase 3 is on main,** the copy GitHub shows first.
 6. **How PACT is shared is decided:** one master, many independent copies, hosted wherever each client wants (D25).
 7. **PACT is free for everyone** under the Apache 2.0 license. Client information is kept in a separate private repository (D26, D27), and that is now a standing rule with an automatic check (D28).
 
@@ -51,13 +52,23 @@
 
 16. **The full VMPI example is inside PACT.** Four made-up stores, the survey, results, team reports, an action plan and a guided tour. It is ready to show, and it can be copied for another service department.
 
+17. **Phase 3: the real screens.**
+   - **Build:** a project from nothing, from a ready template, or from a survey you already use. Seven steps, a preview, and nothing counts until you publish.
+   - **Collect:** forms on a phone, without an account. A private link locks to the first phone that starts it, so a forwarded link opens nothing.
+   - **Discover:** who to talk to first, both views side by side, several raters compared with each other, results by group, themes, and a dashboard you can arrange.
+   - **Act:** requests for help, with their status.
+   - **The Kit Builder:** an agent that interviews someone and writes the project for them.
+   - Three agents who knew nothing about PACT each built a project alone. Separate agents attacked it in four reviews. The last one was repeated until it found nothing serious.
+
 ## Next step
-**Phase 3: the real screens.** Build a project, collect answers and explore the results, without code.
+**Phase 4: advice, action plans and AI.** Results that explain themselves, a shared action plan, and checking whether it helped.
+- It starts when Ricardo says go.
 - Nothing goes online without Ricardo's yes.
-- The first-time owner test must be done before Phase 3.
-- The hand-over log for agents is `docs/v3/phase-1/PROGRESS.md`.
+- The hand-over log for agents is `docs/v3/phase-3/PROGRESS.md`.
 
 ## What needs Ricardo
-- Choose someone for the first-time owner test. It comes before Phase 3.
+- Say go for Phase 4.
+- If the test site should show the new screens: sign in to Cloudflare once.
+- Later, for the pilot: choose a real person for the first-time owner test. So far only agents have done it.
 - Before the first temporary client site: decide on a separate Cloudflare account and a web address.
-- Before hosting a copy for a client: a written hosting agreement that covers their data.
+- Before hosting a copy for a client: a written hosting agreement that covers their data, and an outside security review.
